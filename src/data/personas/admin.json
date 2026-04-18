@@ -1,0 +1,8 @@
+{
+  "id": "admin",
+  "name": "Alex Chen",
+  "role": "Workspace admin",
+  "bio": "Oversees the whole CRM workspace. Cares about team-wide pipeline health, data hygiene, and reporting.",
+  "defaultFeatures": [],
+  "overrides": {}
+}

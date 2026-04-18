@@ -1,0 +1,39 @@
+name: Compile Registry and Scenarios
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  compile:
+    if: "!contains(github.event.head_commit.message, '[automated]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm ci
+
+      - name: Sync feature manifests
+        run: npx tsx scripts/sync-manifests.ts
+
+      - name: Sync requested slots
+        run: npx tsx scripts/sync-requested-slots.ts
+
+      - name: Compile scenarios
+        run: npx tsx scripts/compile-scenarios.ts
+
+      - name: Commit compiled outputs
+        run: |
+          git config user.name "prototype-bot"
+          git config user.email "prototype-bot@noreply"
+          git add src/registry/features.registry.json
+          git add src/registry/slots.registry.json
+          git add src/scenarios/compiled/
+          git diff --cached --quiet || git commit -m "chore: compile registry and scenarios [automated]"
+          git push

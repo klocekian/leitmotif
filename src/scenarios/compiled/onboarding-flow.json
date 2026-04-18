@@ -1,0 +1,35 @@
+{
+  "id": "onboarding-flow",
+  "label": "New Rep First Week",
+  "description": "Follows a new rep from account setup through her first deal.",
+  "generatedAt": "2026-04-18T16:19:23.262Z",
+  "steps": [
+    {
+      "id": "empty-contacts",
+      "route": "/contacts",
+      "persona": "new-rep",
+      "dataState": "empty",
+      "annotation": "Priya logs in for the first time. Her contacts list is empty."
+    },
+    {
+      "id": "import-start",
+      "route": "/contacts/import",
+      "persona": "new-rep",
+      "dataState": "empty",
+      "annotation": "She starts a contact import."
+    },
+    {
+      "route": "/contacts",
+      "persona": "new-rep",
+      "dataState": "growing",
+      "promptInjection": "onboarding-post-import.md",
+      "cannedResponse": {
+        "trigger": "first-message",
+        "response": "Your import is complete. You now have 12 contacts ready to work. Want me to help prioritize who to reach out to first?"
+      },
+      "annotation": "AI proactively surfaces prioritization after import. Canned response guarantees the right message for this demo moment.",
+      "_sourceFeature": "ai-recommendations",
+      "_slot": "post-import"
+    }
+  ]
+}

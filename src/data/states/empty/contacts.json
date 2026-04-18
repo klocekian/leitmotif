@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "c-001",
+      "firstName": "Priya",
+      "lastName": "Nair",
+      "email": "priya@leitmotif.example",
+      "company": null,
+      "title": null,
+      "lastActivity": null,
+      "deal": null,
+      "score": null,
+      "tags": []
+    }
+  ],
+  "totalCount": 1,
+  "meta": { "dataState": "empty", "lastUpdated": "2026-01-08" }
+}

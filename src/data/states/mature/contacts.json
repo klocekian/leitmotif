@@ -1,0 +1,21 @@
+{
+  "items": [
+    { "id": "c-001", "firstName": "Priya", "lastName": "Nair", "email": "priya@meridian.example", "company": "Meridian Systems", "title": "VP Engineering", "lastActivity": "2026-01-05", "deal": "d-023", "score": 84, "tags": ["enterprise", "warm"] },
+    { "id": "c-002", "firstName": "Marcus", "lastName": "Hale", "email": "marcus@northwind.example", "company": "Northwind Labs", "title": "Director, Platform", "lastActivity": "2026-01-04", "deal": "d-018", "score": 71, "tags": ["mid-market", "new"] },
+    { "id": "c-003", "firstName": "Anika", "lastName": "Sato", "email": "anika@oakmont.example", "company": "Oakmont Retail", "title": "Head of Ops", "lastActivity": "2025-12-30", "deal": "d-009", "score": 77, "tags": ["warm"] },
+    { "id": "c-004", "firstName": "Jonas", "lastName": "Weber", "email": "jonas@helix.example", "company": "Helix Analytics", "title": "CTO", "lastActivity": "2026-01-02", "deal": "d-011", "score": 91, "tags": ["enterprise", "champion"] },
+    { "id": "c-005", "firstName": "Tomás", "lastName": "Ortega", "email": "tomas@brightpath.example", "company": "Brightpath", "title": "RevOps Lead", "lastActivity": "2025-12-19", "deal": "d-014", "score": 65, "tags": ["mid-market"] },
+    { "id": "c-006", "firstName": "Saanvi", "lastName": "Reddy", "email": "saanvi@ferris.example", "company": "Ferris Systems", "title": "VP Sales", "lastActivity": "2025-12-27", "deal": "d-017", "score": 78, "tags": ["enterprise"] },
+    { "id": "c-007", "firstName": "Elena", "lastName": "Park", "email": "elena@lakeside.example", "company": "Lakeside Partners", "title": "Founder", "lastActivity": "2025-12-10", "deal": "d-021", "score": 62, "tags": ["warm"] },
+    { "id": "c-008", "firstName": "Hiro", "lastName": "Tanaka", "email": "hiro@cedargrove.example", "company": "Cedargrove", "title": "Head of Product", "lastActivity": "2025-12-22", "deal": "d-013", "score": 80, "tags": ["warm"] },
+    { "id": "c-009", "firstName": "Amara", "lastName": "Obi", "email": "amara@slate.example", "company": "Slate & Co", "title": "VP Customer Success", "lastActivity": "2025-12-15", "deal": "d-016", "score": 69, "tags": ["mid-market"] },
+    { "id": "c-010", "firstName": "Ben", "lastName": "Huang", "email": "ben@polaris.example", "company": "Polaris Tech", "title": "Director, Eng", "lastActivity": "2025-12-29", "deal": "d-019", "score": 74, "tags": ["enterprise"] },
+    { "id": "c-011", "firstName": "Ines", "lastName": "Rossi", "email": "ines@acmeco.example", "company": "Acme Co", "title": "CFO", "lastActivity": "2025-12-01", "deal": null, "score": 48, "tags": ["cold"] },
+    { "id": "c-012", "firstName": "Kwame", "lastName": "Boateng", "email": "kwame@cliffside.example", "company": "Cliffside", "title": "VP Marketing", "lastActivity": "2025-12-08", "deal": "d-020", "score": 66, "tags": [] },
+    { "id": "c-013", "firstName": "Lena", "lastName": "Schultz", "email": "lena@atlasco.example", "company": "Atlas & Co", "title": "Chief of Staff", "lastActivity": "2025-12-16", "deal": "d-012", "score": 82, "tags": ["warm"] },
+    { "id": "c-014", "firstName": "Wesley", "lastName": "Ng", "email": "wesley@summit.example", "company": "Summit Labs", "title": "VP Engineering", "lastActivity": "2025-12-03", "deal": "d-022", "score": 71, "tags": ["mid-market"] },
+    { "id": "c-015", "firstName": "Rachel", "lastName": "Moreno", "email": "rachel@kestrel.example", "company": "Kestrel Supply", "title": "COO", "lastActivity": "2025-11-29", "deal": "d-024", "score": 68, "tags": ["warm"] }
+  ],
+  "totalCount": 62,
+  "meta": { "dataState": "mature", "lastUpdated": "2026-01-08" }
+}

@@ -1,0 +1,17 @@
+{
+  "featureId": "ai-recommendations",
+  "scenario": "onboarding-flow",
+  "slot": "post-import",
+  "order": 1,
+  "step": {
+    "route": "/contacts",
+    "persona": "new-rep",
+    "dataState": "growing",
+    "promptInjection": "onboarding-post-import.md",
+    "cannedResponse": {
+      "trigger": "first-message",
+      "response": "Your import is complete. You now have 12 contacts ready to work. Want me to help prioritize who to reach out to first?"
+    },
+    "annotation": "AI proactively surfaces prioritization after import. Canned response guarantees the right message for this demo moment."
+  }
+}

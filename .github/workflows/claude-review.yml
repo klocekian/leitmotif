@@ -1,0 +1,56 @@
+name: Claude PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+  issue_comment:
+    types: [created]
+
+jobs:
+  claude-review:
+    if: |
+      github.event_name == 'pull_request' ||
+      contains(github.event.comment.body, '@claude review')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm ci
+
+      - name: Assemble Claude context
+        run: |
+          cat PROTOTYPE.md > claude-context.md
+          printf "\n---\n" >> claude-context.md
+          cat REVIEW_RULES.md >> claude-context.md
+          printf "\n---\n" >> claude-context.md
+          printf "## Current slots.registry.json\n\n" >> claude-context.md
+          cat src/registry/slots.registry.json >> claude-context.md
+          printf "\n## Current flows.registry.json\n\n" >> claude-context.md
+          cat src/registry/flows.registry.json >> claude-context.md
+          printf "\n## PR Diff\n\n" >> claude-context.md
+          git diff origin/main...HEAD >> claude-context.md
+
+      - name: Call Claude API
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: npx tsx scripts/claude-review.ts
+
+      - name: Post Claude review comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (!fs.existsSync('claude-review-output.md')) return;
+            const review = fs.readFileSync('claude-review-output.md', 'utf8');
+            await github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: review
+            });

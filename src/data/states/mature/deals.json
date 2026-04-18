@@ -1,0 +1,20 @@
+{
+  "items": [
+    { "id": "d-009", "name": "Oakmont Retail - Expansion", "stage": "proposal", "amount": 72000, "owner": "power-user", "closeDate": "2026-01-18" },
+    { "id": "d-011", "name": "Helix Analytics - Enterprise", "stage": "negotiation", "amount": 145000, "owner": "power-user", "closeDate": "2026-01-22" },
+    { "id": "d-012", "name": "Atlas & Co - Platform", "stage": "proposal", "amount": 54000, "owner": "power-user", "closeDate": "2026-02-02" },
+    { "id": "d-013", "name": "Cedargrove - Growth", "stage": "qualified", "amount": 38000, "owner": "new-rep", "closeDate": "2026-02-14" },
+    { "id": "d-014", "name": "Brightpath - RevOps", "stage": "discovery", "amount": 26000, "owner": "new-rep", "closeDate": "2026-03-04" },
+    { "id": "d-016", "name": "Slate & Co - CS Platform", "stage": "proposal", "amount": 63000, "owner": "power-user", "closeDate": "2026-02-09" },
+    { "id": "d-017", "name": "Ferris Systems - Enterprise", "stage": "negotiation", "amount": 118000, "owner": "power-user", "closeDate": "2026-01-28" },
+    { "id": "d-018", "name": "Northwind Labs - Growth", "stage": "qualified", "amount": 41000, "owner": "new-rep", "closeDate": "2026-02-21" },
+    { "id": "d-019", "name": "Polaris Tech - Expansion", "stage": "proposal", "amount": 79000, "owner": "power-user", "closeDate": "2026-02-03" },
+    { "id": "d-020", "name": "Cliffside - Platform", "stage": "discovery", "amount": 33000, "owner": "power-user", "closeDate": "2026-03-11" },
+    { "id": "d-021", "name": "Lakeside Partners - Starter", "stage": "qualified", "amount": 22000, "owner": "new-rep", "closeDate": "2026-02-25" },
+    { "id": "d-022", "name": "Summit Labs - Platform", "stage": "proposal", "amount": 58000, "owner": "power-user", "closeDate": "2026-02-11" },
+    { "id": "d-023", "name": "Meridian Systems - Enterprise", "stage": "negotiation", "amount": 162000, "owner": "power-user", "closeDate": "2026-01-31" },
+    { "id": "d-024", "name": "Kestrel Supply - Ops", "stage": "proposal", "amount": 49000, "owner": "power-user", "closeDate": "2026-02-15" }
+  ],
+  "totalCount": 52,
+  "meta": { "dataState": "mature", "lastUpdated": "2026-01-08" }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "deal-walkthrough",
+  "label": "Walk a mature deal to close",
+  "description": "Power user takes a warm deal through review and close.",
+  "steps": [
+    {
+      "id": "open-deals",
+      "route": "/deals",
+      "persona": "power-user",
+      "dataState": "mature",
+      "annotation": "Carlos reviews his pipeline."
+    },
+    {
+      "id": "deal-detail",
+      "route": "/deals/d-023",
+      "persona": "power-user",
+      "dataState": "mature",
+      "annotation": "He opens the Meridian deal."
+    }
+  ],
+  "featureStepSlots": [
+    {
+      "id": "mid-deal-insight",
+      "insertAfter": "deal-detail",
+      "description": "Steps features may inject after the deal detail is opened."
+    }
+  ]
+}

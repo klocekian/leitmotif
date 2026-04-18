@@ -1,0 +1,33 @@
+{
+  "id": "onboarding-flow",
+  "label": "New Rep First Week",
+  "description": "Follows a new rep from account setup through her first deal.",
+  "steps": [
+    {
+      "id": "empty-contacts",
+      "route": "/contacts",
+      "persona": "new-rep",
+      "dataState": "empty",
+      "annotation": "Priya logs in for the first time. Her contacts list is empty."
+    },
+    {
+      "id": "import-start",
+      "route": "/contacts/import",
+      "persona": "new-rep",
+      "dataState": "empty",
+      "annotation": "She starts a contact import."
+    }
+  ],
+  "featureStepSlots": [
+    {
+      "id": "post-import",
+      "insertAfter": "import-start",
+      "description": "Steps features may inject after the import completes."
+    },
+    {
+      "id": "pre-deal",
+      "insertAfter": "post-import",
+      "description": "Steps features may inject before first deal creation."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "items": [
+    { "id": "co-001", "name": "Meridian Systems", "industry": "Software", "size": 350 },
+    { "id": "co-002", "name": "Northwind Labs", "industry": "Data", "size": 80 },
+    { "id": "co-003", "name": "Helix Analytics", "industry": "Analytics", "size": 220 },
+    { "id": "co-004", "name": "Ferris Systems", "industry": "Hardware", "size": 500 },
+    { "id": "co-005", "name": "Cedargrove", "industry": "Retail", "size": 120 },
+    { "id": "co-006", "name": "Polaris Tech", "industry": "Security", "size": 180 },
+    { "id": "co-007", "name": "Oakmont Retail", "industry": "Retail", "size": 900 },
+    { "id": "co-008", "name": "Atlas & Co", "industry": "Finance", "size": 240 },
+    { "id": "co-009", "name": "Summit Labs", "industry": "Biotech", "size": 300 },
+    { "id": "co-010", "name": "Kestrel Supply", "industry": "Logistics", "size": 420 }
+  ],
+  "totalCount": 48,
+  "meta": { "dataState": "mature", "lastUpdated": "2026-01-08" }
+}

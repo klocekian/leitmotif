@@ -1,0 +1,17 @@
+{
+  "id": "ai-recommendations",
+  "label": "AI Recommendations",
+  "owner": "maya",
+  "status": "active",
+  "personas": ["admin", "power-user"],
+  "dataStates": ["growing", "mature"],
+  "requestedSlots": [],
+  "contributions": {
+    "slots": [
+      { "slot": "contact-detail:sidebar-panel", "component": "AIContactInsights" },
+      { "slot": "nav:global-badge", "component": "AIAlertBadge" }
+    ],
+    "flows": [],
+    "actions": []
+  }
+}

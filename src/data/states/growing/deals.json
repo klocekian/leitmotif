@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "id": "d-001", "name": "Meridian Systems - Platform", "stage": "discovery", "amount": 48000, "owner": "power-user", "closeDate": "2026-03-01" },
+    { "id": "d-002", "name": "Northwind Labs - Starter", "stage": "qualified", "amount": 18000, "owner": "new-rep", "closeDate": "2026-02-10" },
+    { "id": "d-003", "name": "Helix Analytics - Expansion", "stage": "negotiation", "amount": 92000, "owner": "power-user", "closeDate": "2026-01-28" },
+    { "id": "d-004", "name": "Ferris Systems - Pilot", "stage": "discovery", "amount": 22000, "owner": "power-user", "closeDate": "2026-03-22" },
+    { "id": "d-005", "name": "Cedargrove - Starter", "stage": "qualified", "amount": 14000, "owner": "new-rep", "closeDate": "2026-02-18" },
+    { "id": "d-006", "name": "Polaris Tech - Platform", "stage": "proposal", "amount": 56000, "owner": "power-user", "closeDate": "2026-02-05" }
+  ],
+  "totalCount": 6,
+  "meta": { "dataState": "growing", "lastUpdated": "2026-01-08" }
+}

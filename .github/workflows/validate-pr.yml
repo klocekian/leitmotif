@@ -1,0 +1,57 @@
+name: Validate PR
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm ci
+
+      - name: Validate manifests
+        run: npx tsx scripts/validate-manifests.ts
+
+      - name: Validate slot declarations
+        run: npx tsx scripts/validate-slots.ts
+
+      - name: Validate flow positions
+        run: npx tsx scripts/validate-flow-positions.ts
+
+      - name: Validate scenario steps
+        run: npx tsx scripts/validate-scenario-steps.ts
+
+      - name: Post validation summary
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (!fs.existsSync('validation-report.json')) return;
+            const report = JSON.parse(fs.readFileSync('validation-report.json', 'utf8'));
+            const lines = [];
+            lines.push(`## Validation Report`);
+            lines.push(`**Status:** ${report.status || 'unknown'}`);
+            if (report.errors && report.errors.length) {
+              lines.push(`\n### Errors`);
+              for (const e of report.errors) lines.push(`- ${e}`);
+            }
+            if (report.warnings && report.warnings.length) {
+              lines.push(`\n### Warnings`);
+              for (const w of report.warnings) lines.push(`- ${w}`);
+            }
+            await github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: lines.join('\n')
+            });

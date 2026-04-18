@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-04-18T16:19:22.150Z",
+  "slots": [
+    {
+      "id": "contacts:list-header",
+      "surface": "Contacts",
+      "location": "/contacts",
+      "description": "Banner area above the contacts list table.",
+      "accepts": "banner",
+      "maxContributors": 2
+    },
+    {
+      "id": "contact-detail:sidebar-panel",
+      "surface": "Contact Detail",
+      "location": "/contacts/:id",
+      "description": "Right-side panel on a contact detail page.",
+      "accepts": "panel",
+      "maxContributors": null
+    },
+    {
+      "id": "deal-detail:sidebar-panel",
+      "surface": "Deal Detail",
+      "location": "/deals/:id",
+      "description": "Right-side panel on a deal detail page.",
+      "accepts": "panel",
+      "maxContributors": null
+    },
+    {
+      "id": "nav:global-badge",
+      "surface": "Contacts",
+      "location": "global",
+      "description": "Global navigation badge area for alerts.",
+      "accepts": "badge",
+      "maxContributors": 3
+    },
+    {
+      "id": "settings:feature-panels",
+      "surface": "Settings",
+      "location": "/settings",
+      "description": "Feature-owned panel area on the settings page.",
+      "accepts": "panel",
+      "maxContributors": null
+    }
+  ]
+}

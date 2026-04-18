@@ -1,0 +1,136 @@
+.layout {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  height: 100vh;
+}
+
+.controlBar {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.controlGroup {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.controlLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pill {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.pillActive {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0b0d13;
+  font-weight: 600;
+}
+
+.nav {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 6px 16px;
+  display: flex;
+  gap: 4px;
+}
+
+.navLink {
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: var(--radius);
+}
+
+.navLinkActive {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.main {
+  overflow: auto;
+  padding: 20px;
+}
+
+.scenarioPlayer {
+  background: var(--surface-2);
+  border-top: 1px solid var(--border);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.scenarioAnnotation {
+  flex: 1;
+  color: var(--text-muted);
+}
+
+.cannedBadge {
+  background: var(--accent-2);
+  color: #0b0d13;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.designOverlaySlot {
+  position: relative;
+  border: 2px dashed var(--accent-2);
+  padding: 8px;
+  margin: 4px 0;
+  border-radius: var(--radius);
+}
+
+.designOverlayLabel {
+  position: absolute;
+  top: -10px;
+  left: 8px;
+  background: var(--bg);
+  color: var(--accent-2);
+  padding: 0 6px;
+  font-size: 10px;
+  font-family: var(--font-mono);
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 340px;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  padding: 16px;
+  overflow: auto;
+  z-index: 20;
+}
+
+.shareBtn {
+  background: var(--accent);
+  border: none;
+  color: #0b0d13;
+  padding: 6px 12px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+}
