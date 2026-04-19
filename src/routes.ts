@@ -8,6 +8,7 @@ export const ROUTES = {
   dealDetail: '/deals/:id',
   companies: '/companies',
   settings: '/settings',
+  designSystem: '/design-system',
 } as const;
 
 export const SURFACES = {

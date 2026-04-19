@@ -32,7 +32,7 @@ export default function ControlBar() {
 
   return (
     <header className={styles.controlBar}>
-      <strong style={{ marginRight: 8 }}>Leitmotif</strong>
+      <strong className={styles.brand} style={{ marginRight: 8 }}>Leitmotif</strong>
 
       <div className={styles.controlGroup}>
         <span className={styles.controlLabel}>Persona</span>
@@ -68,7 +68,7 @@ export default function ControlBar() {
 
       <div className={styles.controlGroup}>
         <button
-          className={`${styles.pill} ${state.designMode ? styles.pillActive : ''}`}
+          className={`${styles.pill} ${state.designMode ? styles.pillDesignActive : ''}`}
           onClick={toggleDesignMode}
         >
           Design mode
@@ -98,11 +98,11 @@ export default function ControlBar() {
       {featureDrawerOpen && (
         <div className={styles.drawer}>
           <h3 style={{ marginTop: 0 }}>Features</h3>
-          <p style={{ color: 'var(--text-muted)', fontSize: 12 }}>
+          <p style={{ color: 'var(--muted-foreground)', fontSize: 12 }}>
             Toggle which features are active in the current state.
           </p>
           {allFeatures.length === 0 && (
-            <p style={{ color: 'var(--text-muted)' }}>No features registered yet.</p>
+            <p style={{ color: 'var(--muted-foreground)' }}>No features registered yet.</p>
           )}
           {allFeatures.map((f) => (
             <label
@@ -116,7 +116,7 @@ export default function ControlBar() {
               />
               <span>
                 <strong>{f.label}</strong>
-                <span style={{ color: 'var(--text-muted)', marginLeft: 8 }}>
+                <span style={{ color: 'var(--muted-foreground)', marginLeft: 8 }}>
                   {f.owner} · {f.status}
                 </span>
               </span>

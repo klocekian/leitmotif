@@ -21,7 +21,7 @@ export function Slot({ id, placeholder, max }: SlotProps) {
     const key = `${c.feature.id}:${c.component}`;
     if (!Component) {
       return (
-        <div key={key} style={{ color: 'var(--warn)', fontSize: 12 }}>
+        <div key={key} style={{ color: 'var(--destructive)', fontSize: 12 }}>
           Missing component: {c.feature.id}/{c.component}
         </div>
       );

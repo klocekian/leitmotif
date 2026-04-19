@@ -15,7 +15,7 @@ export function CompaniesList() {
     <section className={styles.page}>
       <div className={styles.pageHeader}>
         <h1>Companies</h1>
-        <span style={{ color: 'var(--text-muted)' }}>{data?.totalCount ?? 0} total</span>
+        <span style={{ color: 'var(--muted-foreground)' }}>{data?.totalCount ?? 0} total</span>
       </div>
       <div className={styles.card}>
         <table className={styles.table}>

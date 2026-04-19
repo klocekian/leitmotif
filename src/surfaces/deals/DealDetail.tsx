@@ -45,7 +45,7 @@ export function DealDetail() {
           <Slot
             id="deal-detail:sidebar-panel"
             placeholder={
-              <div className={styles.card} style={{ color: 'var(--text-muted)' }}>
+              <div className={styles.card} style={{ color: 'var(--muted-foreground)' }}>
                 No sidebar panels active.
               </div>
             }

@@ -37,7 +37,7 @@ export function ContactDetail() {
         <h1>
           {contact.firstName} {contact.lastName}
         </h1>
-        <span style={{ color: 'var(--text-muted)' }}>score {contact.score ?? '—'}</span>
+        <span style={{ color: 'var(--muted-foreground)' }}>score {contact.score ?? '—'}</span>
       </div>
 
       <div className={styles.twoCol}>
@@ -57,7 +57,7 @@ export function ContactDetail() {
           <h3 style={{ marginTop: 16 }}>Ask the assistant</h3>
           <div className={styles.chatBox}>
             {llm.messages.length === 0 && (
-              <div style={{ color: 'var(--text-muted)', fontSize: 12 }}>
+              <div style={{ color: 'var(--muted-foreground)', fontSize: 12 }}>
                 No conversation yet. Ask anything about this contact.
               </div>
             )}
@@ -103,7 +103,7 @@ export function ContactDetail() {
           <Slot
             id="contact-detail:sidebar-panel"
             placeholder={
-              <div className={styles.card} style={{ color: 'var(--text-muted)' }}>
+              <div className={styles.card} style={{ color: 'var(--muted-foreground)' }}>
                 No sidebar panels active.
               </div>
             }

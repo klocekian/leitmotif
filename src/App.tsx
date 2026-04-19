@@ -9,6 +9,7 @@ import { DealDetail } from './surfaces/deals/DealDetail';
 import { DealCreate } from './surfaces/deals/DealCreate';
 import { CompaniesList } from './surfaces/companies/CompaniesList';
 import { Settings } from './surfaces/settings/Settings';
+import { DesignSystemPreview } from './surfaces/design-system/DesignSystemPreview';
 import { ROUTES } from './routes';
 
 export default function App() {
@@ -25,6 +26,7 @@ export default function App() {
           <Route path={ROUTES.dealDetail} element={<DealDetail />} />
           <Route path={ROUTES.companies} element={<CompaniesList />} />
           <Route path={ROUTES.settings} element={<Settings />} />
+          <Route path={ROUTES.designSystem} element={<DesignSystemPreview />} />
         </Routes>
       </Shell>
     </LLMProvider>

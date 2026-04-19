@@ -1,0 +1,190 @@
+/*
+ * Design System Tokens
+ * Based on shadcn/ui design system (https://ui.shadcn.com)
+ * Uses oklch color space for perceptually uniform colors
+ */
+
+/* ─── Light Theme (default) ─── */
+:root {
+  /* Base radius — all other radii derive from this */
+  --radius: 0.625rem;
+
+  /* Derived radius scale */
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Background & Foreground */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+
+  /* Card */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+
+  /* Popover */
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+
+  /* ─── Brand Blue Scale ─── */
+  --blue-50:  oklch(0.97 0.014 254);
+  --blue-100: oklch(0.93 0.034 254);
+  --blue-200: oklch(0.87 0.065 254);
+  --blue-300: oklch(0.79 0.108 254);
+  --blue-400: oklch(0.70 0.155 254);
+  --blue-500: oklch(0.62 0.19 254);
+  --blue-600: oklch(0.55 0.20 254);
+  --blue-700: oklch(0.47 0.18 254);
+  --blue-800: oklch(0.38 0.14 254);
+  --blue-900: oklch(0.30 0.10 254);
+  --blue-950: oklch(0.22 0.07 254);
+
+  /* ─── Design Mode Magenta Scale ─── */
+  --magenta-50:  oklch(0.97 0.014 330);
+  --magenta-100: oklch(0.93 0.04 330);
+  --magenta-200: oklch(0.87 0.08 330);
+  --magenta-300: oklch(0.78 0.14 330);
+  --magenta-400: oklch(0.68 0.19 330);
+  --magenta-500: oklch(0.60 0.23 330);
+  --magenta-600: oklch(0.53 0.24 330);
+  --magenta-700: oklch(0.45 0.21 330);
+  --magenta-800: oklch(0.37 0.17 330);
+  --magenta-900: oklch(0.30 0.12 330);
+  --magenta-950: oklch(0.22 0.08 330);
+
+  /* Design mode — overlay/highlight color for non-production UI */
+  --design: var(--magenta-500);
+  --design-foreground: oklch(0.985 0 0);
+  --design-muted: var(--magenta-100);
+  --design-border: var(--magenta-300);
+
+  /* Primary — brand blue */
+  --primary: var(--blue-600);
+  --primary-foreground: oklch(0.985 0 0);
+
+  /* Secondary */
+  --secondary: oklch(0.97 0.005 254);
+  --secondary-foreground: var(--blue-900);
+
+  /* Muted */
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+
+  /* Accent — lighter blue tint for hovers */
+  --accent: oklch(0.95 0.02 254);
+  --accent-foreground: var(--blue-900);
+
+  /* Destructive */
+  --destructive: oklch(0.577 0.245 27.325);
+
+  /* Border, Input, Ring */
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: var(--blue-500);
+
+  /* Chart palette */
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+
+  /* Sidebar */
+  --sidebar: oklch(0.985 0.005 254);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: var(--blue-600);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.95 0.02 254);
+  --sidebar-accent-foreground: var(--blue-900);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: var(--blue-500);
+
+  /* Typography */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing base */
+  --spacing: 0.25rem;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 oklch(0 0 0 / 0.05);
+  --shadow: 0 1px 3px 0 oklch(0 0 0 / 0.1), 0 1px 2px -1px oklch(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px oklch(0 0 0 / 0.1), 0 2px 4px -2px oklch(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px oklch(0 0 0 / 0.1), 0 4px 6px -4px oklch(0 0 0 / 0.1);
+
+  /* Z-index scale */
+  --z-dropdown: 50;
+  --z-sticky: 40;
+  --z-overlay: 30;
+  --z-modal: 50;
+  --z-popover: 50;
+  --z-toast: 100;
+
+  /* Transitions */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+}
+
+/* ─── Dark Theme ─── */
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+
+  --primary: var(--blue-400);
+  --primary-foreground: var(--blue-950);
+
+  --secondary: oklch(0.269 0.01 254);
+  --secondary-foreground: oklch(0.985 0 0);
+
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+
+  --accent: oklch(0.30 0.04 254);
+  --accent-foreground: oklch(0.985 0 0);
+
+  --destructive: oklch(0.704 0.191 22.216);
+
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: var(--blue-400);
+
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+
+  --sidebar: oklch(0.18 0.02 254);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: var(--blue-400);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.30 0.04 254);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: var(--blue-400);
+
+  /* Design mode — brighter for dark backgrounds */
+  --design: var(--magenta-400);
+  --design-foreground: oklch(0.985 0 0);
+  --design-muted: oklch(0.30 0.08 330);
+  --design-border: var(--magenta-500);
+
+  --shadow-sm: 0 1px 2px 0 oklch(0 0 0 / 0.3);
+  --shadow: 0 1px 3px 0 oklch(0 0 0 / 0.4), 0 1px 2px -1px oklch(0 0 0 / 0.4);
+  --shadow-md: 0 4px 6px -1px oklch(0 0 0 / 0.4), 0 2px 4px -2px oklch(0 0 0 / 0.4);
+  --shadow-lg: 0 10px 15px -3px oklch(0 0 0 / 0.4), 0 4px 6px -4px oklch(0 0 0 / 0.4);
+}

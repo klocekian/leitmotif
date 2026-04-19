@@ -10,16 +10,16 @@ export default function DesignModeOverlay() {
   const [tab, setTab] = useState<'slots' | 'llm'>('slots');
 
   return (
-    <aside className={styles.drawer} style={{ width: 400 }}>
+    <aside className={styles.drawer} style={{ width: 400, borderLeft: '3px solid var(--magenta-400)' }}>
       <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
         <button
-          className={`${styles.pill} ${tab === 'slots' ? styles.pillActive : ''}`}
+          className={`${styles.pill} ${tab === 'slots' ? styles.pillDesignActive : ''}`}
           onClick={() => setTab('slots')}
         >
           Slots
         </button>
         <button
-          className={`${styles.pill} ${tab === 'llm' ? styles.pillActive : ''}`}
+          className={`${styles.pill} ${tab === 'llm' ? styles.pillDesignActive : ''}`}
           onClick={() => setTab('llm')}
         >
           LLM inspector
@@ -28,7 +28,7 @@ export default function DesignModeOverlay() {
 
       {tab === 'slots' && (
         <div>
-          <h3 style={{ marginTop: 0 }}>Slot registry</h3>
+          <h3 style={{ marginTop: 0, color: 'var(--magenta-500)' }}>Slot registry</h3>
           {slotsRegistry.slots.map((slot: any) => {
             const contributors = allFeatures.filter((f) =>
               (f.contributions?.slots ?? []).some((c: any) => c.slot === slot.id)
@@ -37,24 +37,26 @@ export default function DesignModeOverlay() {
               <div
                 key={slot.id}
                 style={{
-                  border: '1px solid var(--border)',
-                  borderRadius: 6,
+                  border: '1px solid var(--magenta-200)',
+                  borderLeft: '3px solid var(--magenta-400)',
+                  borderRadius: 'var(--radius-lg)',
                   padding: 8,
                   marginBottom: 8,
                   fontSize: 12,
+                  background: 'var(--magenta-50)',
                 }}
               >
-                <div style={{ fontFamily: 'var(--font-mono)', color: 'var(--accent-2)' }}>
+                <div style={{ fontFamily: 'var(--font-mono)', color: 'var(--magenta-600)', fontWeight: 700 }}>
                   {slot.id}
                 </div>
-                <div style={{ color: 'var(--text-muted)', margin: '4px 0' }}>
+                <div style={{ color: 'var(--muted-foreground)', margin: '4px 0' }}>
                   {slot.description}
                 </div>
-                <div style={{ fontSize: 11, color: 'var(--text-muted)' }}>
+                <div style={{ fontSize: 11, color: 'var(--muted-foreground)' }}>
                   surface: {slot.surface} · accepts: {slot.accepts} · max:{' '}
                   {slot.maxContributors == null ? '∞' : slot.maxContributors}
                 </div>
-                <div style={{ marginTop: 6 }}>
+                <div style={{ marginTop: 6, color: 'var(--magenta-500)' }}>
                   {contributors.length === 0
                     ? '(no contributors)'
                     : contributors
@@ -69,12 +71,12 @@ export default function DesignModeOverlay() {
 
       {tab === 'llm' && (
         <div>
-          <h3 style={{ marginTop: 0 }}>Assembled system prompt</h3>
+          <h3 style={{ marginTop: 0, color: 'var(--magenta-500)' }}>Assembled system prompt</h3>
           <pre
             style={{
-              background: 'var(--surface-2)',
+              background: 'var(--muted)',
               padding: 8,
-              borderRadius: 4,
+              borderRadius: 'var(--radius-md)',
               fontSize: 11,
               maxHeight: 420,
               overflow: 'auto',

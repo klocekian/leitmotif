@@ -11,9 +11,9 @@
 }
 
 .card {
-  background: var(--surface);
+  background: var(--card);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-xl);
   padding: 14px;
 }
 
@@ -31,11 +31,24 @@
 }
 
 .table th {
-  color: var(--text-muted);
+  color: var(--muted-foreground);
   font-weight: 500;
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
+}
+
+.table tbody tr:hover {
+  background: var(--blue-50);
+}
+
+.table a {
+  color: var(--blue-500);
+  text-decoration: none;
+}
+
+.table a:hover {
+  text-decoration: underline;
 }
 
 .twoCol {
@@ -46,9 +59,9 @@
 
 .chatBox {
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   padding: 10px;
-  background: var(--surface);
+  background: var(--card);
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -57,20 +70,20 @@
 
 .chatMessage {
   padding: 8px 10px;
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   max-width: 80%;
 }
 
 .chatUser {
   align-self: flex-end;
-  background: var(--accent);
-  color: #0b0d13;
+  background: var(--blue-500);
+  color: #fff;
 }
 
 .chatAssistant {
   align-self: flex-start;
-  background: var(--surface-2);
-  color: var(--text);
+  background: var(--secondary);
+  color: var(--secondary-foreground);
 }
 
 .chatInput {
@@ -81,19 +94,30 @@
 
 .input {
   flex: 1;
-  background: var(--surface-2);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  background: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--input);
+  border-radius: var(--radius-md);
   padding: 8px 10px;
 }
 
+.input:focus {
+  outline: none;
+  border-color: var(--blue-400);
+  box-shadow: 0 0 0 3px var(--blue-100);
+}
+
 .primaryBtn {
-  background: var(--accent);
+  background: var(--blue-500);
   border: none;
-  color: #0b0d13;
+  color: #fff;
   padding: 8px 14px;
-  border-radius: var(--radius);
+  border-radius: var(--radius-md);
   cursor: pointer;
   font-weight: 600;
+  transition: background-color 150ms;
+}
+
+.primaryBtn:hover {
+  background: var(--blue-600);
 }

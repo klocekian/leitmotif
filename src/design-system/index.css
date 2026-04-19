@@ -1,0 +1,16 @@
+/*
+ * Design System Entry Point
+ * Import this file to get all design system styles
+ *
+ * Usage: @import './design-system/index.css';
+ *
+ * Layers (in order):
+ *   1. tokens.css    — CSS custom properties (colors, spacing, radius, etc.)
+ *   2. base.css      — Reset + base element styles
+ *   3. utilities.css  — Utility classes (text, bg, border, layout helpers)
+ *   4. components.css — Pre-built component classes (btn, card, input, etc.)
+ */
+
+@import './base.css';
+@import './utilities.css';
+@import './components.css';

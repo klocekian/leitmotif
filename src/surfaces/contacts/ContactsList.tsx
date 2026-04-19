@@ -20,7 +20,7 @@ export function ContactsList() {
     <section className={styles.page}>
       <div className={styles.pageHeader}>
         <h1>Contacts</h1>
-        <span style={{ color: 'var(--text-muted)' }}>{data?.totalCount ?? 0} total</span>
+        <span style={{ color: 'var(--muted-foreground)' }}>{data?.totalCount ?? 0} total</span>
       </div>
 
       <Slot id="contacts:list-header" />

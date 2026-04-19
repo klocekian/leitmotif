@@ -14,7 +14,7 @@ export function DealCreate() {
             <li key={step.id} style={{ padding: '6px 0' }}>
               <strong>{step.label}</strong>
               {step.id && (
-                <span style={{ color: 'var(--text-muted)', marginLeft: 8, fontSize: 12 }}>
+                <span style={{ color: 'var(--muted-foreground)', marginLeft: 8, fontSize: 12 }}>
                   #{step.id}
                 </span>
               )}
